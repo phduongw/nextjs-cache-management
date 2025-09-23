@@ -43,7 +43,11 @@ await fetch("https://api.example.com/products", {
   - Lần sau có request đến cùng route, Next.js có thể trả về ngay từ cache thay vì render lại từ đầu.
 - **Phạm vi:** Toàn bộ route, chứ không chỉ là data.
 - **Dùng cho:** Static routes (SSG) hoặc ISR (`revalidate`).
-
+- Việc cache này sẽ xảy ra ở quá trình build project.
+- Nextjs sẽ pre-render tất cả các page trong application ngoại trừ các dynamic page.
+- Trong quá trình build, với các page được kí hiệu là 
+  - hình tròn: Là những page được pre-render
+  - Hình chữ nhân: Là những page không được cache
 ---
 
 ## 4. Router Cache 🧭
